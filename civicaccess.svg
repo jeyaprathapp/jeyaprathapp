@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 180" width="700" height="180" role="img" aria-label="CivicAccess: Citizen-services frontend demo">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.cover,.fx{display:none}}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22e4ff"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#ff3ea5"/></linearGradient>
+<pattern id="p" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#3b82f6" stroke-opacity=".13"/></pattern></defs>
+<rect width="700" height="180" rx="14" fill="#070b17"/><rect width="700" height="180" rx="14" fill="url(#p)"/>
+<rect x="540" y="70" width="24" height="80" fill="#0d1326" stroke="#3dffa2" stroke-width="2"/><rect x="584" y="70" width="24" height="80" fill="#0d1326" stroke="#3dffa2" stroke-width="2"/><rect x="628" y="70" width="24" height="80" fill="#0d1326" stroke="#3dffa2" stroke-width="2"/><path d="M525 68L594 30L664 68Z" fill="#0d1326" stroke="#3b82f6" stroke-width="2"/><text x="32" y="84" font-size="44" fill="#e6f1ff" font-weight="bold">CivicAccess</text><text x="32" y="124" font-size="20" fill="#3dffa2" >Citizen-services frontend demo</text><rect x="32" y="138" width="180" height="4" fill="url(#g)"/>
+<rect x="2" y="2" width="696" height="176" rx="12" fill="none" stroke="url(#g)" stroke-width="2.5"/></svg>
