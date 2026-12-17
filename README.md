@@ -115,7 +115,7 @@ def answer(store, llm, question: str):
 ### Recent activity
 
 <!--ACTIVITY:START-->
-- Waiting for the first workflow run.
+- No recent public activity yet.
 <!--ACTIVITY:END-->
 
 ## `> contribution_grid`
