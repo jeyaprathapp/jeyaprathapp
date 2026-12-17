@@ -81,7 +81,7 @@ def answer(store, llm, question: str):
 
 > This is a frontend demo using sample data. It is not an official or certified government service.
 
-<!-- Add when ready: [Live demo](URL)  ·  [Repository](URL) -->
+[![Live demo](https://img.shields.io/badge/LIVE_DEMO-22e4ff?style=for-the-badge&logoColor=black)](https://jeyaprathapp.github.io/civicaccess-accessible-services-portal/)
 
 <img src="assets/project-banners/orbit.svg" width="100%" alt="ORBIT">
 
@@ -120,7 +120,9 @@ def answer(store, llm, question: str):
 
 ## `> contribution_grid`
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jeyaprathapp&bg_color=070b17&color=22e4ff&line=a855f7&point=ff3ea5&hide_border=true" width="100%" alt="Contribution graph">
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jeyaprathapp&bg_color=070b17&color=22e4ff&line=a855f7&point=ff3ea5&hide_border=true" width="100%" alt="GitHub Contribution Graph"/>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake/snake-dark.svg">
