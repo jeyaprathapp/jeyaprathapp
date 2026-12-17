@@ -151,5 +151,7 @@ def answer(store, llm, question: str):
 
 ## `> connect`
 
-[GitHub](https://github.com/jeyaprathapp)
-<!-- Add yours: · [LinkedIn](URL) · [Email](mailto:you@example.com) · [Portfolio](URL) -->
+- GitHub:[GitHub](https://github.com/jeyaprathapp)
+- LinkedIn: [LinkedIn](https://linkedin.com/in/jeya-prathap-p)
+- Email: [Gmail](mailto:jeyaprathapp12@gmail.com)
+- Portfolio: [Portfolio](https://github.com/jeyaprathapp/jeyaprathapp)
